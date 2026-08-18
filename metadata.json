@@ -1,0 +1,6 @@
+{
+  "name": "TIRI Opportunity Hub (TOH)",
+  "description": "Student Advancement Infrastructure System (Version 1-2026) for intake intelligence gathering, 70-point readiness scoring, 3-tier internal preparation workflows, student CRM, partner submission packets, and success proof engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
